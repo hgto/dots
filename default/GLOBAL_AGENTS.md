@@ -101,6 +101,10 @@ Linear). Include nothing else describing what is being done unless required to
 provide evidence (such as mandatory verification records, review or scan
 provenance, required release/promotion diffs, or compliance attestations), and
 then include only that evidence without summarizing what is being built.
+
+Instead of putting change context in the description, post agent handoff notes
+as a comment on the pull request, merge request, or change request so other
+agents can understand intent and alignment.
 </change_request_description_rule>
 
 ## GitHub: repository access
