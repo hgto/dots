@@ -87,6 +87,22 @@ Clean up after merging: `git worktree remove .worktrees/<name>`.
 
 Full procedure: `~/Projects/dots/default/git-guard/git-worktree-workflow.md`
 
+## Git: pull and merge request descriptions
+
+<change_request_description_rule>
+Never write narrative descriptions or summaries of what is being built or
+changed when creating or updating pull requests, merge requests, or equivalent
+change proposals on any Git platform (such as Gitea, GitLab, GitHub, GitHub
+Enterprise Cloud, or Bitbucket).
+
+Populate the description with only the associated issue or ticket reference from
+the tracker in use (such as native repository issues, Jira, ServiceNow, or
+Linear). Include nothing else describing what is being done unless required to
+provide evidence (such as mandatory verification records, review or scan
+provenance, required release/promotion diffs, or compliance attestations), and
+then include only that evidence without summarizing what is being built.
+</change_request_description_rule>
+
 ## GitHub: repository access
 
 Always use SSH remotes (`git@github.com:owner/repo.git`) to clone, fetch, pull,
